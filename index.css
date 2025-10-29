@@ -1,0 +1,71 @@
+@import url("https://fonts.cdnfonts.com/css/cursed-timer-ulil");
+
+body {
+  margin: 0;
+  background-color: #1b244a;
+}
+
+.container {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-top: 50px;
+}
+
+.home-container,
+.away-container {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.text-container h1,
+.text-container p {
+  margin: 20px 0;
+}
+
+#away-score-display,
+#home-score-display {
+  background-color: black;
+  width: 186px;
+  height: 144px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  border-radius: 5px;
+}
+
+h1 {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-style: bold;
+  font-size: 48px;
+  color: white;
+}
+
+p {
+  font-family: "Cursed Timer ULiL", sans-serif;
+  font-size: 108px;
+  color: rgba(249, 79, 109, 1);
+}
+
+button {
+  width: 54px;
+  height: 54px;
+  color: #9aabd8;
+  font-family: "Cursed Timer ULiL", sans-serif;
+  background-color: transparent;
+  border: 2.4px solid #9aabd8;
+  border-radius: 5px;
+  margin: 0 1.2px;
+  font-size: 23px;
+  cursor: pointer;
+}
+
+a {
+  display: flex;
+  justify-content: center;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-style: bold;
+}
